@@ -1,0 +1,8 @@
+[Desktop Entry]
+Encoding=UTF-8
+Name=Network
+Name[ko]=네트워크
+GenericName=Network
+URL[$e]=remote:/
+Icon=network-workgroup
+Type=Link
