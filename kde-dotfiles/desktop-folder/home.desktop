@@ -1,0 +1,8 @@
+[Desktop Entry]
+Encoding=UTF-8
+Name=Home
+Name[ko]=홈
+GenericName=Personal Files
+URL[$e]=$HOME
+Icon=user-home
+Type=Link
